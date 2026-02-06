@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>flex box</title>
+    <style>
+    .img-style{
+        height: 220px;
+        width: 150px;
+        border-radius: 10px;
+        align-items: center;
+
+    }
+    .box1{
+     height: 300px;
+     width: 250px;
+     border: 3px solid black;
+      text-align: center;
+      border-radius: 10px;
+    
+    }
+    
+        .Grandparent{
+         display: flex;
+      flex-direction:row;
+      justify-content:space-between ;
+      align-items:center;
+      height: 50vh;
+      gap: 20px;
+      background-color: blue;
+      border-radius: 10px;
+      border:3px solid black ;
+      padding:1rem;
+        }
+     .parent{
+        display: flex;
+        gap: 20px;
+     }
+    .content{
+        display: flex;
+        gap: 20px;
+        font-size:xx-large;
+        justify-content:end;
+        justify-content:flex-end ;
+    
+    }
+    
+
+  </style>
+</head>
+<body>
+
+    <div class="Grandparent">
+        <div class="parent">
+    <div class="box1">
+        <img class="img-style" src="https://static.vecteezy.com/system/resources/previews/023/654/784/non_2x/golden-logo-template-free-png.png" alt="restaurant">
+      <h3>gold logo</h3>
+     </div>
+     <div class="box1">
+        <img class="img-style"src="https://static.vecteezy.com/system/resources/previews/023/654/784/non_2x/golden-logo-template-free-png.png" alt="restaurant">
+      <h3>gold logo</h3>
+     </div>
+     <div class="box1">
+        <img class="img-style" src="https://static.vecteezy.com/system/resources/previews/023/654/784/non_2x/golden-logo-template-free-png.png" alt="restaurant">
+      <h3>gold logo</h3>
+     </div>
+    </div>
+    </div>
+
+    <div></div>
+    <div class="content">
+        <p>contact us</p>
+        <p>login</p>
+        <p>log out</p>
+    </div>
+
+
+</body>
+</html>

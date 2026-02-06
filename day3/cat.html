@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>cat project</title>
+ <style>
+    .image-container{
+        display: flex;
+        flex-direction: column;
+    }
+    .main-parent{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100vh;
+        align-items: center;
+        background-color: black;
+    }
+    .bulb-style{
+        height:200px;
+        width:200px;
+    }
+ </style>
+
+
+</head>
+<body>
+    <div class="main-parent">
+
+        <div class="image-container">
+            <img class="bulb-style"id="bulbid"src="https://static.vecteezy.com/system/resources/thumbnails/008/091/873/small/old-light-bulbs-shine-in-the-darkness-images-photo.jpg" alt="bulbimage">
+            <img class="bulb-style"id="catid" src="https://images.pexels.com/photos/18397343/pexels-photo-18397343/free-photo-of-stray-cat-in-city-at-night.jpeg" alt="catimage">
+
+        </div>
+        <div>
+            <button onclick="bulbon()"style="background-color:red; color:white;padding:10px;border-radius:20px;">bulb on </button>
+            <button onclick="bulboff()"style="background-color:green; color:white;padding:10px;border-radius:20px;">bulb off</button>
+        </div>
+    </div>
+    <script>
+        let bulbimage=document.getElementById("buldid");
+        console.log("bulbimage");
+        let catimage=document.getElementById("catid");
+        console.log("catimage");
+
+        function bulbon(){
+            console.log(bulbon);
+            bulbimage.src="https://static.vecteezy.com/system/resources/thumbnails/008/091/873/small/old-light-bulbs-shine-in-the-darkness-images-photo.jpg";
+
+            catimage.src="https://images.pexels.com/photos/18397343/pexels-photo-18397343/free-photo-of-stray-cat-in-city-at-night.jpeg";
+        }
+
+        function bulbof(){
+            console.log(bulbof);
+            bulbimage.src="https://media.istockphoto.com/id/523616495/photo/light-bulb.jpg?s=612x612&w=0&k=20&c=pjv-wWMBRNvnE5G68k5CWe6id34gkvxkMleizCj1AYM=";
+
+            catimage.src="https://i.pinimg.com/736x/86/86/e7/8686e72a32f642bafb19b483d64007b7.jpg";
+        }
+    </script>
+</body>
+</html>
+  

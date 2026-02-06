@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .p-style{
+            color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <div id="main-parent">
+
+    </div>
+    <script>
+        let maindiv=document.getElementById("main-parent");
+        console.log(maindiv);
+ 
+        let h1tag=document.createElement("h1");
+        h1tag.textContent="hello world";
+        maindiv.appendChild(h1tag);
+
+        let paratag=document.createElement("p");
+        paratag.textContent="hello how are mahi";
+        paratag.style.backgroundColor="red"
+        paratag.classList.add("p-style")
+        maindiv.appendChild(paratag);
+        
+    </script>
+</body>
+</html> 
